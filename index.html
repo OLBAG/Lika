@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Для Лики 💗</title>
+<meta name="claude:search" content="Милый розовый сайт-открытка на месяц отношений для девушки Лики. Несколько страниц: главная, наш месяц, за что я тебя люблю и письмо. На фоне плавают надписи «I love you» и «я люблю тебя». Love website, anniversary card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Comfortaa:wght@400;700&display=swap">
+<style>
+:root{--bg1:#ffe3ee;--bg2:#ffc2d9;--ink:#8a2150;--soft:#c2457f;--card:rgba(255,255,255,.72);--bgtext:#ff7fb0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#3a1428;--bg2:#5a1f3f;--ink:#ffd3e5;--soft:#ff9cc4;--card:rgba(80,25,55,.7);--bgtext:#ff6fa5}}
+:root[data-theme="dark"]{--bg1:#3a1428;--bg2:#5a1f3f;--ink:#ffd3e5;--soft:#ff9cc4;--card:rgba(80,25,55,.7);--bgtext:#ff6fa5}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:Comfortaa,"Trebuchet MS",sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--bg1),var(--bg2));background-attachment:fixed;overflow-x:hidden;text-align:center}
+#bg{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+#bg span{position:absolute;font-family:Pacifico,cursive;color:var(--bgtext);opacity:.2;white-space:nowrap;animation:drift linear infinite}
+@keyframes drift{from{transform:translateY(0) rotate(var(--r))}to{transform:translateY(-40px) rotate(var(--r))}}
+main{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:36px 20px 120px}
+.page{display:none;animation:pop .5s ease}
+.page.on{display:block}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+h1,h2{font-family:Pacifico,cursive;font-weight:400;margin:.2em 0;color:var(--soft)}
+h1{font-size:2.6rem}h2{font-size:1.9rem}
+.big{font-size:5rem;animation:beat 1.2s infinite;display:block;margin:10px 0}
+@keyframes beat{0%,100%{transform:scale(1)}30%{transform:scale(1.18)}60%{transform:scale(1.05)}}
+.card{background:var(--card);backdrop-filter:blur(6px);border-radius:24px;padding:18px 20px;margin:14px 0;box-shadow:0 8px 24px rgba(194,69,127,.18);text-align:left}
+.card b{color:var(--soft)}
+button.b{font:inherit;font-weight:700;border:0;border-radius:999px;padding:14px 28px;margin-top:14px;background:linear-gradient(135deg,#ff8fbd,#ff5c9d);color:#fff;box-shadow:0 6px 18px rgba(255,92,157,.45);cursor:pointer}
+button.b:active{transform:scale(.95)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;justify-content:center;gap:6px;padding:10px 10px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);backdrop-filter:blur(10px)}
+nav a{flex:1;max-width:120px;text-decoration:none;color:var(--ink);font-size:.72rem;padding:6px 2px;border-radius:16px}
+nav a i{display:block;font-style:normal;font-size:1.4rem}
+nav a.on{background:rgba(255,92,157,.22);color:var(--soft);font-weight:700}
+.tl{border-left:3px dotted var(--soft);margin-left:10px;padding-left:18px;text-align:left}
+.tl div{margin:16px 0;position:relative}
+.tl div:before{content:"💗";position:absolute;left:-33px;top:-2px;font-size:1.1rem}
+.flip{cursor:pointer;min-height:64px;text-align:center;font-weight:700}
+.heart{position:fixed;z-index:9;pointer-events:none;font-size:26px;animation:up 1.6s ease-out forwards}
+@keyframes up{to{transform:translateY(-220px) scale(1.5);opacity:0}}
+.letter{font-size:1.02rem;line-height:1.7}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<main>
+<section class="page" id="home">
+<span class="big">💖</span>
+<h1>Лика</h1>
+<p style="font-size:1.15rem">Нашему первому месяцу — ура! 🎀</p>
+<div class="card" style="text-align:center">Этот сайт — только для тебя.<br>Ты — самое милое, что случилось со мной ✨</div>
+<button class="b" id="boom">Нажми, если любишь меня 💞</button>
+</section>
+
+<section class="page" id="month">
+<h2>Наш месяц 🌸</h2>
+<div class="tl">
+<div><b>Начало</b><br>День, когда мы стали парой. Я до сих пор улыбаюсь, когда вспоминаю.</div>
+<div><b>Первые встречи</b><br>Каждая прогулка и каждая минута рядом — мои любимые.</div>
+<div><b>Каждый день</b><br>Просыпаюсь и первым делом думаю о тебе.</div>
+<div><b>Сегодня</b><br>Ровно месяц. И это только начало 💗</div>
+</div>
+</section>
+
+<section class="page" id="why">
+<h2>За что я тебя люблю 🍓</h2>
+<p>Нажимай на карточки!</p>
+<div class="card flip" data-t="За твою улыбку 😊">Причина №1</div>
+<div class="card flip" data-t="За то, что с тобой мне спокойно и тепло 🫶">Причина №2</div>
+<div class="card flip" data-t="За твой смех, от которого у меня внутри всё тает 🍬">Причина №3</div>
+<div class="card flip" data-t="За то, что ты — это ты, моя Лика 💕">Причина №4</div>
+</section>
+
+<section class="page" id="letter">
+<h2>Письмо 💌</h2>
+<div class="card letter" id="lt" style="display:none">
+Моя любимая Лика!<br><br>
+Прошёл всего месяц, а кажется, что я знаю тебя всю жизнь. Ты делаешь мои дни ярче, а меня — счастливее.<br><br>
+Спасибо, что ты рядом. Я хочу быть с тобой и в обычные дни, и в самые важные.<br><br>
+Я люблю тебя. I love you. 💗<br><br>
+<b>Твой самый любящий человек</b>
+</div>
+<button class="b" id="open">Открыть письмо 💌</button>
+</section>
+</main>
+
+<nav>
+<a href="#home"><i>🏠</i>Главная</a>
+<a href="#month"><i>📅</i>Месяц</a>
+<a href="#why"><i>🍓</i>Причины</a>
+<a href="#letter"><i>💌</i>Письмо</a>
+</nav>
+
+<script>
+const bg=document.getElementById('bg'),words=['I love you','я люблю тебя'];
+for(let i=0;i<26;i++){const s=document.createElement('span');s.textContent=words[i%2];
+s.style.cssText='left:'+(Math.random()*90-10)+'%;top:'+(Math.random()*100)+'%;font-size:'+(18+Math.random()*30)+'px;--r:'+(Math.random()*30-15)+'deg;animation-duration:'+(5+Math.random()*6)+'s;animation-direction:alternate';bg.appendChild(s)}
+function burst(x,y){for(let i=0;i<14;i++){const h=document.createElement('div');h.className='heart';h.textContent=['💖','💗','💕','🌸'][i%4];h.style.left=(x+Math.random()*80-40)+'px';h.style.top=y+'px';h.style.animationDelay=(Math.random()*.3)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),2200)}}
+document.getElementById('boom').onclick=e=>burst(e.clientX,e.clientY);
+document.getElementById('open').onclick=e=>{document.getElementById('lt').style.display='block';e.target.style.display='none';burst(innerWidth/2,innerHeight/2)};
+document.querySelectorAll('.flip').forEach(c=>{const o=c.textContent;c.onclick=e=>{c.textContent=c.textContent===o?c.dataset.t:o;burst(e.clientX,e.clientY)}});
+function route(){const id=(location.hash||'#home').slice(1);const ok=document.getElementById(id)?id:'home';
+document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===ok));
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+ok));scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
